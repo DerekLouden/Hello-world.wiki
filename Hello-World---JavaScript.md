@@ -3,7 +3,7 @@ Note: Items in _italics_ are very important and/or useful.
   
 Let’s put first things first though,
 ## Vanilla JavaScript
-**Foundation**
+**Foundation**  
 [Introduction](https://www.w3schools.com/js/js_intro.asp)  
 [Where-To](https://www.w3schools.com/js/js_whereto.asp)  
 

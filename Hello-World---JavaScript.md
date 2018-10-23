@@ -22,8 +22,8 @@ Let’s put first things first though,
 [_Invocation_](https://www.w3schools.com/js/js_variables.asp)  
 [Call](https://www.w3schools.com/js/js_function_call.asp)  
 
-**DOM**
-[Intro](https://www.w3schools.com/js/js_function_call.asp)
-[HTML DOM](https://www.w3schools.com/js/js_htmldom_html.asp)
-[CSS DOM](https://www.w3schools.com/js/js_htmldom_css.asp)
+**DOM**  
+[Intro](https://www.w3schools.com/js/js_function_call.asp)  
+[HTML DOM](https://www.w3schools.com/js/js_htmldom_html.asp)  
+[CSS DOM](https://www.w3schools.com/js/js_htmldom_css.asp)  
 [Animation DOM](https://www.w3schools.com/js/js_htmldom_animate.asp)
